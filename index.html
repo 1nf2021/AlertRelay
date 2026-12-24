@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alert Relay</title>
+  <meta name="description" content="Alert Relay monitors selected Android notifications and forwards important alerts through configured delivery channels.">
+  <style>
+    :root { --blue:#1769e0; --ink:#172033; --muted:#5c667a; --bg:#f5f8fc; --card:#fff; }
+    * { box-sizing:border-box; } body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+    header { background:linear-gradient(135deg,#0b4fba,#2787f5); color:white; padding:72px 20px 64px; } .wrap { max-width:940px; margin:auto; }
+    h1 { margin:0 0 12px; font-size:clamp(2.2rem,6vw,4rem); letter-spacing:-.04em; } h2 { margin-top:0; font-size:1.45rem; } p { margin:10px 0; }
+    .tagline { font-size:1.2rem; max-width:680px; opacity:.95; } main { padding:28px 20px 60px; } .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
+    .card { background:var(--card); border-radius:16px; padding:24px; box-shadow:0 5px 22px rgba(22,48,88,.08); } .card h2 { color:#124fba; }
+    a { color:var(--blue); font-weight:600; } footer { border-top:1px solid #dce4ef; padding:25px 20px 40px; color:var(--muted); font-size:.94rem; }
+    .button { display:inline-block; margin-top:20px; margin-right:8px; background:white; color:#124fba; padding:10px 17px; border-radius:9px; text-decoration:none; }
+  </style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Alert Relay</h1>
+  <p class="tagline">Private Android notification monitoring and emergency alert forwarding for selected contacts and delivery channels.</p>
+  <a class="button" href="privacy.html">Privacy Policy</a>
+  <a class="button" href="terms.html">Terms of Service</a>
+</div></header>
+<main><div class="wrap">
+  <div class="grid">
+    <section class="card"><h2>What it does</h2><p>Alert Relay monitors notifications from applications selected by the user, matches configured keywords, and forwards matching alerts through enabled channels.</p></section>
+    <section class="card"><h2>Delivery channels</h2><p>Depending on the user’s configuration, alerts can be sent through Gmail API, direct SMS, and best-effort WhatsApp assistance.</p></section>
+    <section class="card"><h2>Private use</h2><p>This application is intended for private, personal use. It is not a public emergency-response service and does not guarantee delivery.</p></section>
+  </div>
+  <section class="card" style="margin-top:18px"><h2>Permissions and data</h2><p>The user controls Android Notification Access, SMS, Contacts, Accessibility, Gmail, and Google Drive permissions. Notification content and settings are processed for the configured relay functions. Alert Relay does not sell personal data or use advertising trackers.</p><p>Read the <a href="privacy.html">Privacy Policy</a> for details and the <a href="terms.html">Terms of Service</a> for usage conditions.</p></section>
+</div></main>
+<footer><div class="wrap">Alert Relay · Private personal-use application · Contact: <a href="mailto:siewbong@gmail.com">siewbong@gmail.com</a></div></footer>
+</body>
+</html>
